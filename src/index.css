@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@keyframes kenBurnsZoomIn {
+  0% { transform: scale(1.0) translate(0, 0); }
+  100% { transform: scale(1.18) translate(-1%, -1%); }
+}
+@keyframes kenBurnsZoomOut {
+  0% { transform: scale(1.18) translate(-1%, -1%); }
+  100% { transform: scale(1.0) translate(0, 0); }
+}
+@keyframes kenBurnsPanLeft {
+  0% { transform: scale(1.12) translate(2%, 0); }
+  100% { transform: scale(1.12) translate(-2%, 0); }
+}
+@keyframes kenBurnsPanRight {
+  0% { transform: scale(1.12) translate(-2%, 0); }
+  100% { transform: scale(1.12) translate(2%, 0); }
+}
+@keyframes kenBurnsOrbit {
+  0% { transform: scale(1.15) rotate(0deg) translate(-2%, -2%); }
+  50% { transform: scale(1.22) rotate(1deg) translate(2%, 2%); }
+  100% { transform: scale(1.15) rotate(0deg) translate(-2%, -2%); }
+}
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+@keyframes glimPulse {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.45; }
+}
+
+.animate-ken-zoom-in { animation: kenBurnsZoomIn 10s ease-in-out infinite alternate; }
+.animate-ken-zoom-out { animation: kenBurnsZoomOut 10s ease-in-out infinite alternate; }
+.animate-ken-pan-left { animation: kenBurnsPanLeft 10s ease-in-out infinite alternate; }
+.animate-ken-pan-right { animation: kenBurnsPanRight 10s ease-in-out infinite alternate; }
+.animate-ken-orbit { animation: kenBurnsOrbit 12s ease-in-out infinite; }
+.animate-scanline { animation: scanline 4s linear infinite; }
+.animate-glim-pulse { animation: glimPulse 3s ease-in-out infinite; }

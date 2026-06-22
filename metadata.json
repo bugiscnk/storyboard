@@ -1,0 +1,6 @@
+{
+  "name": "Storyboard Script & Prompt Generator",
+  "description": "Generator naskah storyboard interaktif bertema fakta unik dunia dengan berbagai pilihan gaya seni (Claymation, Anime, 3D Pixar, dll), lengkap dengan naskah narasi VO, petunjuk penyutradaraan, serta prompt gambar dan video bertenaga AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
